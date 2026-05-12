@@ -1,0 +1,4 @@
+# Não há dependências externas para este projeto simples.
+# Se houvesse, seriam listadas aqui, por exemplo:
+# requests==2.28.1
+# beautifulsoup4==4.11.1
